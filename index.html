@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Metode Pembayaran</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <audio autoplay loop>
+      <source src="soun/1.mp3" type="audio/mp3">
+  </audio>
+
+<!-- Splash / Welcome --> 
+<div class="welcome-screen"> <div class="welcome-text">✨ Selamat Datang ✨</div> 
+<div class="welcome-sub">Payment Alvin</div> </div>
+  
+  <!-- Main Content -->
+  <div class="container">
+    <h1>💳 Payment Alvin</h1>
+
+    <div class="payment-method" onclick="copyToClipboard('dana')">
+      <div class="method-info">
+        <div class="method-name">DANA</div>
+        <div class="method-number">AN : Alvin</div>
+        <div class="method-number" id="dana">085746093382</div>
+      </div>
+      <button class="copy-btn">Copy</button>
+    </div>
+
+    <div class="payment-method" onclick="copyToClipboard('gopay')">
+      <div class="method-info">
+        <div class="method-name">Gopay</div>
+        <div class="method-number">AN : Alvin</div>
+        <div class="method-number" id="gopay">085746093382</div>
+      </div>
+      <button class="copy-btn">Copy</button>
+    </div>
+
+    <div class="payment-method" onclick="copyToClipboard('ovo')">
+      <div class="method-info">
+        <div class="method-name">OVO</div>
+        <div class="method-number" id="ovo">BELUM TERDAFTAR</div>
+      </div>
+      <button class="copy-btn">Copy</button>
+    </div>
+
+    <div class="qris-section">
+      <img src="images/qris.jpg" alt="QRIS" id="qrisImage">
+      <button class="zoom-btn" onclick="openModal()">Perbesar QRIS</button>
+    </div>
+  </div>
+
+  <!-- Modal QRIS -->
+  <div id="qrisModal" class="modal">
+    <span class="close" onclick="closeModal()">&times;</span>
+    <img class="modal-content" id="qrisFullImage" src="images/qris.jpg" alt="QRIS Full">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
